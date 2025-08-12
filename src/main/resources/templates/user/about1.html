@@ -1,0 +1,531 @@
+
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+        <!-- fontAwesome CDN -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+  
+    </head>
+    <body>
+        <div class="container-fluid">
+            <div class="container-fluid homeDiv">
+                <nav class="navbar navbar-expand-sm navbar-default">
+                    <div class="container-fluid">
+                        <img th:src="@{/images/scope-india-thambanoor-thiruvananthapuram-computer-training-institutes-ote04naepk.avif}"
+                             class="navbar-brand rounded-circle"
+                             height="60px"
+                             width="60px" />
+                        <span class="text-white navLogoText">Scope India</span>
+
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/}">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/CoursesView}">Courses</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/about1}">About Us</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/Registration}">Registration</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/login}">Login</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="aboutHead text-white">Your <span class="text-warning">Career Partner</span></div>
+                    <!-- <p class="blockquote text-white">-ISO 9001:2015 Certified Company</p> -->
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-sm-6 text-white text-center p-5 aboutDes">
+                            One of India's best Training destinations for Software,
+                         Networking, DevOps and Cloud Computing courses with 18 years of Industrial experience. Over 1,000 
+                        students find their dream careers each year, and we have assisted more than 15,000 students so far.
+                    </div>
+                    <div class="col-sm-6">
+                        <img src="C:\Users\HP\Desktop\main\images\Career-Growth.jpg" class="careerImg">
+
+                    </div>
+                    </div>
+                    </div>
+                    </div>
+                    
+
+                    <div class="container-fluid founderImage">
+                        <div class="row">
+                            <div class="col-sm-7">
+                        <div class="bg-warning nameBox pt-5"><p class="name">Koshy Philip</p>
+                            <i class="fa-brands fa-linkedin icon ms-5 me-2 mb-4"></i><span><i class="fa-brands fa-facebook icon me-2 mb-4"></i></span><span><i class="fa-brands fa-square-twitter fa-lg icon mb-4"></i></span>
+                        </div>
+                        <img src="C:\Users\HP\Desktop\main\images\koshyPhilip.avif" class="koshy">
+                    </div>
+                    
+                    <div class="col">
+                        <h2 class="founderHead ">Our Founder</h2>
+                        <p class="founderPara">With over two decades of experience creating extensive internet systems, 
+                          Suffix E Solutions is a top provider of networking and software services. By concentrating on 
+                          our clients' primary needs, we provide dependable and useful solutions that are suited to their
+                           specifications. From documentation and framework design to coding, testing, and continuing maintenance, 
+                           we have experience with every stage of the development lifecycle. Our knowledgeable engineers, who have 
+                           18 years of experience in a variety of fields, offer detailed direction at every stage of the development
+                            process. Our vast knowledge base enables us to provide our clients with accurate and efficient solutions.</p>
+                            
+                    </div>
+                    </div>
+                 </div>
+                 <div class="container-fluid history">
+                  <h2 class="text-white text-center journey"><i>Our Journey</i></h2>
+                  <ul class="list-inline" style="margin-bottom: 0%;">
+                    <li class="list-inline-item"><i class="fa-solid fa-star trophy1" style="color: #FFD43B;"></i></li>
+                    <li class="list-inline-item"><i class="fa-solid fa-star trophy2" style="color: #FFD43B;"></i></li>
+                    <li class="list-inline-item"><i class="fa-solid fa-star trophy3" style="color: #FFD43B;"></i></li>
+                    <li class="list-inline-item"><i class="fa-solid fa-star trophy4" style="color:#FFD43B;"></i></li>
+                  </ul>
+                  <ul>
+                  <svg viewBox="0 0 1000 100" preserveAspectRatio="none" width:100vw;
+                  height:100px; style="margin-top: 0%;">
+                    <line x1="50" y1="50" x2="90%" y2="50" stroke="#FFD43B" stroke-width="4"/>
+                    <circle cx="100" cy="50" r="8" fill="orange" />
+                    <circle cx="350" cy="50" r="8" fill="orange" />
+                    <circle cx="600" cy="50" r="8" fill="orange" />
+                    <circle cx="850" cy="50" r="8" fill="orange" />
+                  </svg>
+                  <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-sm-3">
+                        <div class="card">
+                          <div class="card-header num1 h2 text-warning">2015</div>
+                          <div class="card-title text-center">
+                          
+                            Scope India  Trivandrum  2015
+                          </div>
+                          <div class="card-body">
+                            SCOPE INDIA began its journey in Trivandrum in 2015 and has steadily grown into a multi-location training powerhouse
+                           
+                          </div>
+                          <a href="#" class="btn btn-warning callNow">call now</a>
+                        </div>
+                      </div>
+                      <div class="col-sm-3">
+                        <div class="card">
+                          <div class="card-header h2 num2  text-warning">2017</div>
+                        <div class="card-title text-center">
+                          Scope India Kochi 2017
+                        </div>
+                        <div class="card-body">
+                           In 2019, we expanded to Kochi to support more aspiring professionals. 
+                        </div>
+                        <a href="#" class="btn btn-warning callNow ">call now</a>
+                      </div>
+                      </div>
+                      <div class="col-sm-3 ">
+                        <div class="card">
+                          <div class="card-header h2 num3  text-warning">2021</div>
+                        <div class="card-title text-center">
+                        Scope India Nagarcoil
+                      </div>
+                      <div class="card-body">
+                        the Nagercoil branch was proudly launched
+                       
+                      </div>
+                      <a href="#" class="btn btn-warning callNow ">call now</a>
+                      </div>
+                      </div>
+                      <div class="col-sm-3  ">
+                        <div class="card">
+                          <div class="card-header h2 num3  text-warning">2023</div>
+                        <div class="card-title text-center">
+                        Scope India Trivandrum Technopark
+                      </div>
+                      <div class="card-body">
+                        in 2023, we launched our Technopark branch - bringing our high-quality training even closer to the heart of Kerala's IT hub. 
+                      
+                      </div>
+                      <a href="#" class="btn btn-warning callNow ">call now</a>
+                      </div>
+                      </div>
+                    </div>
+                  </div>
+                 </div>
+                 <div class="container">
+                  <h2 class="accrediationHead text-center mt-5">Accrediations And Certifications</h2>
+                  <div class="container ">
+                    <img src="C:\Users\HP\Desktop\main\images\scope-india-iaf-certified.webp" class="mx-auto d-block mt-5"/>
+                  
+                    </div>
+                  </div>
+                  <div class="container mt-5">
+                  <div class="row">
+                    <div class="col-sm-12 mx-auto impact">
+                      <h2 class="imapctHead mb-4 text-center mt-5">Impact</h2>
+                      <p class="impactPara">
+                        SCOPE INDIA has helped 15,000+ students build successful careers in IT.
+                         From fresh graduates to working professionals, our alumni are now placed
+                          in reputed companies across India and abroad, thanks to our dedicated placement support
+                           and industry-driven training. The team adopts all contemporary technologies from time to
+                            time, including Data Science, Artificial Intelligence, Cloud Computing, DevOps, etc.
+                      </p>
+
+                    </div>
+                  </div>
+                  </div>
+
+                 </div>
+                 <div class="container">
+                  <h2 class="bg-dark text-white mt-4 pt-2 ps-1">FAQS</h2>
+                 <div class="accordion accordion-flush" id="accordianMain">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head1">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian1" aria-expanded="false" aria-controls="accordian1">
+                          What is the full form of SCOPE?
+                        </button>
+                      </h2>
+                      <div id="accordian1" class="accordion-collapse collapse" aria-labelledby="head1" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">The full form of SCOPE is Suffix's Corporate Organisation for Professional Education.</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head2">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian2" aria-expanded="false" aria-controls="accordian2">
+                          What is SCOPE INDIA?
+                        </button>
+                      </h2>
+                      <div id="accordian2" class="accordion-collapse collapse" aria-labelledby="head2" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">SCOPE INDIA is an organization under Suffix E Solutions, an IT company that provides comprehensive IT support worldwide.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head3">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian3" aria-expanded="false" aria-controls="accordian3">
+                          What are the services provided by SCOPE INDIA?
+                        </button>
+                      </h2>
+                      <div id="accordian3" class="accordion-collapse collapse" aria-labelledby="head3" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">SCOPE INDIA provides training in Software, Networking, Software Testing, DevOps, Cloud Servers, and Digital Marketing for both newbies and corporate clients.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head4">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian4" aria-expanded="false" aria-controls="accordian4">
+                          What are the types of training modes available?
+                        </button>
+                      </h2>
+                      <div id="accordian4" class="accordion-collapse collapse" aria-labelledby="head4" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">At SCOPE INDIA, we offer both live online and offline classes.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head5">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian5" aria-expanded="false" aria-controls="accordian5">
+                          Do you provide placement support?
+                        </button>
+                      </h2>
+                      <div id="accordian5" class="accordion-collapse collapse" aria-labelledby="head5" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes, we provide placement support to all our students until they secure a job.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head6">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian6" aria-expanded="false" aria-controls="accordian6">
+                          What are the minimum qualification requirements needed to attending the training?
+                        </button>
+                      </h2>
+                      <div id="accordian6" class="accordion-collapse collapse" aria-labelledby="head6" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Students who have completed the 12th class are eligible to attend the training.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head7">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian7" aria-expanded="false" aria-controls="accordian7">
+                          What is the minimum age limit for attending the training?
+                        </button>
+                      </h2>
+                      <div id="accordian7" class="accordion-collapse collapse" aria-labelledby="head7" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">The training is open to everyone, with no age restrictions.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head8">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian8" aria-expanded="false" aria-controls="accordian8">
+                          What is On The Job Training (OJT)?
+                        </button>
+                      </h2>
+                      <div id="accordian8" class="accordion-collapse collapse" aria-labelledby="head8" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Students who successfully complete the courses get the opportunity to work on live projects alongside experienced developers for a duration of 3 months.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head9">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian9" aria-expanded="false" aria-controls="accordian9">
+                          Does SCOPE INDIA provide any placement guarantee?
+                        </button>
+                      </h2>
+                      <div id="accordian9" class="accordion-collapse collapse" aria-labelledby="head1" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">No, we only provide placement support.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head10">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian10" aria-expanded="false" aria-controls="accordian10">
+                          Who conducts training for the students?
+                        </button>
+                      </h2>
+                      <div id="accordian10" class="accordion-collapse collapse" aria-labelledby="head10" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">The training is conducted by the working professionals of SUFFIX E SOLUTIONS for the students of SCOPE INDIA.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head11">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian11" aria-expanded="false" aria-controls="accordian11">
+                          is there any refund options
+                        </button>
+                      </h2>
+                      <div id="accordian11" class="accordion-collapse collapse" aria-labelledby="head11" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">No, a refund option is not available as per our company policy.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head12">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian12" aria-expanded="false" aria-controls="accordian12">
+                          Is SCOPE INDIA an ISO certified organization?
+                        </button>
+                      </h2>
+                      <div id="accordian12" class="accordion-collapse collapse" aria-labelledby="head12" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes, SCOPE INDIA(SUFFIX E SOLUTIONS) is an ISO 9001:2015 Certified Organisation</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head13">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian13" aria-expanded="false" aria-controls="accordian13">
+                          Does SCOPE INDIA provide a course completion certificate?
+                        </button>
+                      </h2>
+                      <div id="accordian13" class="accordion-collapse collapse" aria-labelledby="head13" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">We provide a COURSE CUM INTERNSHIP certificate.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head14">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian14" aria-expanded="false" aria-controls="accordian14">
+                          What are the available class times?
+                        </button>
+                      </h2>
+                      <div id="accordian14" class="accordion-collapse collapse" aria-labelledby="head14" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Both one-time payments and installments are available..</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head14">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian14" aria-expanded="false" aria-controls="accordian14">
+                          What are the fee payment options available in SCOPE INDIA?
+                        </button>
+                      </h2>
+                      <div id="accordian14" class="accordion-collapse collapse" aria-labelledby="head14" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Both one-time payments and installments are available.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head15">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian15" aria-expanded="false" aria-controls="accordian15">
+                          What are the available locations of SCOPE INDIA?
+                        </button>
+                      </h2>
+                      <div id="accordian15" class="accordion-collapse collapse" aria-labelledby="head15" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">
+                          The available locations are KOCHI, THAMPANOOR TVM, TECHNOPARK TVM, and NAGERCOIL.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head16">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian16" aria-expanded="false" aria-controls="accordian16">
+                          Do you provide training to foreign students?
+                        </button>
+                      </h2>
+                      <div id="accordian16" class="accordion-collapse collapse" aria-labelledby="head16" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes, we provide training to students according to their preferred timings in live online class mode.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head17">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian17" aria-expanded="false" aria-controls="accordian17">
+                          Does SCOPE INDIA offer lab facilities to the students?
+                        </button>
+                      </h2>
+                      <div id="accordian17" class="accordion-collapse collapse" aria-labelledby="head17" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes, we provide lab facilities with live support at any time.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head18">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian18" aria-expanded="false" aria-controls="accordian18">
+                          What makes SCOPE INDIA unique from other training Institutes?
+                        </button>
+                      </h2>
+                      <div id="accordian18" class="accordion-collapse collapse" aria-labelledby="head18" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Classes are conducted by working professionals from SUFFIX E SOLUTIONS, including software developers, network engineers, cloud engineers, and DevOps engineers with 3 to 20+ years of experience. The training takes place in a real-world working environment, with live, on-demand doubt-clearing sessions available at any time.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head19">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian19" aria-expanded="false" aria-controls="accordian19">
+                          What are the working hours of SCOPE INDIA?
+                        </button>
+                      </h2>
+                      <div id="accordian19" class="accordion-collapse collapse" aria-labelledby="head19" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">The usual working hours are from 9 AM to 6 PM on weekdays and from 9 AM to 1 PM on Saturdays. The office is closed on Sundays.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head20">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian20" aria-expanded="false" aria-controls="accordian20">
+                          What is the duration of the training programs
+                        </button>
+                      </h2>
+                      <div id="accordian20" class="accordion-collapse collapse" aria-labelledby="head20" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Duration varies depending on the course. Typically, training programs range from 1 to 6 months with additional On-the-Job Training.For more information regarding the duration of courses please feel free to contact our office.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head21">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian21" aria-expanded="false" aria-controls="accordian21">
+                          Does SCOPE INDIA provide any special training programs/workshops to college students?
+                        </button>
+                      </h2>
+                      <div id="accordian21" class="accordion-collapse collapse" aria-labelledby="head21" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes, we offer special training programs and workshops for college students.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head22">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian22" aria-expanded="false" aria-controls="accordian22">
+                          Are there any discounts available for the courses?
+                        </button>
+                      </h2>
+                      <div id="accordian22" class="accordion-collapse collapse" aria-labelledby="head22" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">SCOPE INDIA offers special discounts and offers. Please get in touch with our team to know about any current offers.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head23">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian23" aria-expanded="false" aria-controls="accordian23">
+                          What is the teaching methodology at SCOPE INDIA?
+                        </button>
+                      </h2>
+                      <div id="accordian23" class="accordion-collapse collapse" aria-labelledby="head23" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">At SCOPE INDIA we follow a standardized format of teaching with fixed syllabus followed across all five branches. Classes are split into two halves with Theory and Practicals.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head24">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian24" aria-expanded="false" aria-controls="accordian24">
+                          Do you provide any study materials?
+                        </button>
+                      </h2>
+                      <div id="accordian24" class="accordion-collapse collapse" aria-labelledby="head24" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes,students receive study materials with discounts .</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head25">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian25" aria-expanded="false" aria-controls="accordian25">
+                          Can I get recorded sessions if I miss a class?
+                        </button>
+                      </h2>
+                      <div id="accordian25" class="accordion-collapse collapse" aria-labelledby="head1" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Online classes are recorded and the students are given a copy of all recorded classes.</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head26">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian26" aria-expanded="false" aria-controls="accordian26">
+                          Is there a free trial or demo class available?
+                        </button>
+                      </h2>
+                      <div id="accordian26" class="accordion-collapse collapse" aria-labelledby="head26" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes,demo classes are given to students before they take up a course if they insist .</div>
+                      </div>
+                    </div>
+ 
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="head27">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accordian27" aria-expanded="false" aria-controls="accordian27">
+                          Can I join multiple courses at once?
+                        </button>
+                      </h2>
+                      <div id="accordian27" class="accordion-collapse collapse" aria-labelledby="head27" data-bs-parent="#accordianMain">
+                        <div class="accordion-body">Yes,students can sign in for multiple courses</div>
+                      </div>
+                    </div>
+ 
+ 
+
+ 
+                </div>
+                 </div>
+                 <div class=" container visionAndMissionHead text-center mb-4 mt-3 h2 ">Vision And Mission</div>
+                 <div class="container-fluid mt-5 visionImg">
+                 
+                  <div class="vision mt-3">We aspire to become the most respected and forward-thinking training organization in India and beyond by 
+                    shaping the future of IT education via innovation, integrity, and strong industry ties. We intend to expand globally.
+                  </div>
+                  <div class="mission">SCOPE INDIA seeks to close the knowledge gap between education 
+                    and employment by offering interactive, industry-focused IT training led by proficient working professionals and aligned with the latest 
+                    trends and technologies. Our objective is to provide people with the technical expertise and confidence 
+                    they need to build fulfilling careers.
+                  </div>
+                  <div class="values"> we deliver quality, practical tech education with a strong focus on career readiness.
+                     We value integrity, innovation, inclusivity, and lifelong learning, while promoting ethical
+                      responsibility in all that we teach.</div>
+                </div>
+                <footer class="footerClass text-white text-center ">
+                  We are located at Technopark TVM | Thampanoor TVM | Kochi, Kerala | Nagercoil, Tamil Nadu<br>
+                  9745936073 (TPK) 9745936073 (TVM) 7592939481 (EKM) 8075536185 (NGL) info@scopeindia.org<br>
+                  All Rights Reserved SCOPE INDIA & SUFFIX E SOLUTIONS PRIVATE LIMITED © 2007-2025 | Privacy Policy | Blog
+        
+        
+                </footer>
+        
+                 </div>
+                 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+                 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    </body>
+    </html>

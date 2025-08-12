@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #001f3f; /* Navy Blue */
+      color: #001f3f;
+    }
+    nav{
+    background-color: #001f3f;
+    font-size: 20px;;
+
+}
+.navLogoText{
+    font-size: 40px;
+    font-style: italic;
+}
+
+    .section-title {
+      color: #ffc107;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-top: 40px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background-color: white;
+      border: 2px solid #ffc107;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .card-title {
+      color: #001f3f;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container py-5">
+  <nav class="navbar navbar-expand-sm navbar-default">
+    <div class="container-fluid">
+      <img th:src="@{/images/scope-india-thambanoor-thiruvananthapuram-computer-training-institutes-ote04naepk.avif}"
+           class="navbar-brand rounded-circle"
+           height="60px"
+           width="60px" />
+      <span class="text-white navLogoText">Scope India</span>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/}">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/CoursesView}">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/about1}">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/Registration}">Registration</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/login}">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Data Science & AI Section -->
+  <h2 class="text-center section-title">Data Science, AI and Data Analytics Courses</h2>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <div class="col"><div class="card p-3"><h5 class="card-title">Data Science & AI Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Data Analytics Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Microsoft Power BI Course</h5></div></div>
+  </div>
+
+  <!-- Software Courses -->
+  <h2 class="text-center section-title">Software Courses</h2>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <div class="col"><div class="card p-3"><h5 class="card-title">Java Full Stack Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Python Full Stack Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">PHP Full Stack Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">.Net Core Full Stack Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">MERN Full Stack Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">MEAN Full Stack Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Android/iOS Mobile App Course in Google Flutter</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Website Designing Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">UI/UX Design Course</h5></div></div>
+  </div>
+
+  <!-- Networking, Server, Cloud & DevOps Courses -->
+  <h2 class="text-center section-title">Networking, Server, Cloud & DevOps Courses</h2>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <div class="col"><div class="card p-3"><h5 class="card-title">DevOps Engineer Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Cisco Certified Network Associate (CCNA) Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">AWS Architect Associate Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">MS Azure Cloud Administrator Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Red Hat Certified System Administrator (RHCSA)</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Red Hat Certified Engineer (RHCE)</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Networking, Server & Cloud Administration Course</h5></div></div>
+  </div>
+
+  <!-- Software Testing Courses -->
+  <h2 class="text-center section-title">Software Testing Courses</h2>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <div class="col"><div class="card p-3"><h5 class="card-title">ISTQB Manual Testing Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Software Testing Advanced Course</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Software Automation Testing Course</h5></div></div>
+  </div>
+
+  <!-- Other Courses -->
+  <h2 class="text-center section-title">Other Courses</h2>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <div class="col"><div class="card p-3"><h5 class="card-title">Digital Marketing Expert</h5></div></div>
+    <div class="col"><div class="card p-3"><h5 class="card-title">Salesforce</h5></div></div>
+  </div>
+</div>
+
+</body>
+</html>

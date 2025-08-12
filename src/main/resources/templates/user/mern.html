@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    window.onload = function() {
+      const email = localStorage.getItem("studentEmail");
+      if (email) {
+        document.getElementById("studentEmailInput").value = email;
+      }
+    }
+      function confirmSubmit() {
+      return confirm("Are you sure you want to sign up?");
+    }
+</script>
+<h1>mern full stack</h1>
+<p>fee</p>
+<p>duration</p>
+<form th:action="@{/signUpCourse}" th:object="" onsubmit="confirmSubmit()" method="post" >
+    <input type="hidden" id="studentEmailInput">
+    <input type="hidden" name="course" value="mern" >
+    <button type="submit">sign up</button>
+
+</form>
+</body>
+
+</html>
