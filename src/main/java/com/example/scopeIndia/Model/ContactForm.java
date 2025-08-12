@@ -1,4 +1,4 @@
-package com.example.scopeIndia.DTO;
+package com.example.scopeIndia.Model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

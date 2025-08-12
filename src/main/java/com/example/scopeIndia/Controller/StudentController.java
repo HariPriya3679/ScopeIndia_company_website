@@ -1,7 +1,7 @@
 package com.example.scopeIndia.Controller;
 
 import com.example.scopeIndia.Config.UserInfoDetails;
-import com.example.scopeIndia.DTO.ContactForm;
+import com.example.scopeIndia.Model.ContactForm;
 import com.example.scopeIndia.Model.Courses;
 import com.example.scopeIndia.Model.EnrolledCourses;
 import com.example.scopeIndia.Model.Student;
@@ -9,7 +9,6 @@ import com.example.scopeIndia.Repository.ContactRepository;
 import com.example.scopeIndia.Repository.CourseRepository;
 import com.example.scopeIndia.Repository.EnrolledCoursesRepository;
 import com.example.scopeIndia.Repository.UserRepository;
-import com.example.scopeIndia.Service.EmailService;
 import com.example.scopeIndia.Service.Userservice;
 import jakarta.mail.MessagingException;
 import jakarta.mail.internet.MimeMessage;
@@ -50,8 +49,6 @@ public class StudentController {
     @Autowired
     JavaMailSender javaMailSender;
 
-    @Autowired
-    EmailService emailService;
     @Autowired
     JavaMailSender mailSender;
     @Autowired
