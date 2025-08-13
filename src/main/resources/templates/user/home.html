@@ -140,16 +140,16 @@
                         <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/}">Home</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/CoursesView}">Courses</a>
+                        <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/coursesView}">Courses</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/about1}">About Us</a>
+                        <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/about}">About Us</a>
                       </li>
                       <li class="nav-item">
                         <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/contact}">Contact</a>
                       </li>   
                       <li class="nav-item">
-                        <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/Registration}">Registration</a>
+                        <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/register}">Registration</a>
                       </li> 
                       <li class="nav-item">
                         <a class="nav-link btn btn-outline-warning text-white ms-3"th:href="@{/login}">Login</a>
@@ -253,21 +253,21 @@
                         <div class="col-sm-6">
                             <ul class="list-unstyled">
                                 <li>
-                                    <a th:href=*{/}class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
               <span class="badge">
                 <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
               </span>Software Programming
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                               </span> Data Science & AI
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                         </span>  Data Analytics
@@ -275,7 +275,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                               </span> Cloud Computing
@@ -283,7 +283,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                         </span> Mobile App Development
@@ -291,21 +291,21 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                         </span> DevOps
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                              </span> Software Testing
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                         </span>
@@ -313,7 +313,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                                 <img th:src="@{images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                         </span> Networking
@@ -321,13 +321,13 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="#" class="courseName text-decoration-none">
+                                    <a th:href="@{/}" class="courseName text-decoration-none">
                                         <span class="badge">
                                             <img th:src="@{\images\bullet.jpg}" class="rounded-circle bulletImage" alt="bullet" />
                                         </span> Digital Marketing
 
                                     </a>
-                                                              </li>
+                                </li>
 
                             </ul>
                         </div>
@@ -694,7 +694,7 @@
                   <span class="carousel-control-next-icon" aria-hidden="true"></span>
                   <span class="visually-hidden">Next</span>
                 </button>
-                
+
               </div>
         </div>
         <div class="container">
@@ -704,9 +704,9 @@
             </div>
           </div>
         </div>
-       
+
         <!-- <div class="mission mt-5">
-          
+
           <div class="card me-5 missionCard">
             <div class="">
               <div class="card-title text-warning  h2 cardHead mt-4 p-3"><span class="badge"><img src="C:\Users\HP\Desktop\main\images\target.png" style="height: 40px; width:40px;"></span>
@@ -727,8 +727,8 @@
                OUR VISION
               </div>
               <div class="card-text p-4 h5">
-                We aspire to become the most respected and forward-thinking training 
-                organization in India and beyond by shaping the future of IT education 
+                We aspire to become the most respected and forward-thinking training
+                organization in India and beyond by shaping the future of IT education
                 via innovation, integrity, and strong industry ties. We intend to expand globally.
               </div>
             </div>

@@ -76,9 +76,59 @@ public class StudentController {
             session.setAttribute("userEmail", userDetails.getUsername());
         }
 
-
         return "redirect:/reset-password";
     }
+    @GetMapping("/coursesView")
+    public String viewCoursesPage(){
+        return "user/courses";
+    }
+    @GetMapping("/about")
+    public String viewAboutPage(){
+        return "user/about1";
+    }
+
+    @GetMapping("/java")
+    public String viewJavaPage(){
+        return "user/python";
+    }
+    @GetMapping("/python")
+    public String viewPythonPage(){
+        return "user/python";
+    }
+    @GetMapping("/php")
+    public String viewPhpPage(){
+        return "user/php";
+    }
+    @GetMapping("/dotNet")
+    public String viewdotNetPage(){
+        return "user/DotNet";
+    }
+    @GetMapping("/mern")
+    public String viewMernPage(){
+        return "user/mern";
+    }
+    @GetMapping("/mean")
+    public String viewMeanPage(){
+        return "user/python";
+    }
+    @GetMapping("/flutter")
+    public String viewFlutterPage(){
+        return "user/python";
+    }
+    @GetMapping("/webDesigning")
+    public String viewwebDesigningPage(){
+        return "user/python";
+    }
+    @GetMapping("/uiDesigning")
+    public String viewUiPage() {
+        return "user/python";
+    }
+
+
+
+
+
+
     @GetMapping("/reset-password")
     public String showResetPassForm(Model model, HttpSession session) {
         String studentEmail = (String) session.getAttribute("userEmail");

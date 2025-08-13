@@ -31,7 +31,8 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/", "/register", "/verify", "/login", "/sendTempPassword","/reset-password","/contact").permitAll()
+                        .requestMatchers("/", "/register", "/verify", "/login", "/sendTempPassword","/reset-password","/contact","/coursesView",
+                                "/uiDesigning","/webDesigning","/flutter","/mean","/mern","/dotNet","/php","/python","/java","/about").permitAll()
                         .requestMatchers("/css/**", "/js/**", "/images/**", "/webjars/**").permitAll()
                         .anyRequest().authenticated()
                 )

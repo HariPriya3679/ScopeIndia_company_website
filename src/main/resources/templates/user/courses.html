@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns:th="http://thymeleaf.org">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -72,10 +72,10 @@
             <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/CoursesView}">Courses</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/about1}">About Us</a>
+            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/about}">About Us</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/Registration}">Registration</a>
+            <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/register}">Registration</a>
           </li>
           <li class="nav-item">
             <a class="nav-link btn btn-outline-warning text-white ms-3" th:href="@{/login}">Login</a>
@@ -96,15 +96,70 @@
   <!-- Software Courses -->
   <h2 class="text-center section-title">Software Courses</h2>
   <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-    <div class="col"><div class="card p-3"><h5 class="card-title">Java Full Stack Course</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">Python Full Stack Course</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">PHP Full Stack Course</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">.Net Core Full Stack Course</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">MERN Full Stack Course</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">MEAN Full Stack Course</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">Android/iOS Mobile App Course in Google Flutter</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">Website Designing Course</h5></div></div>
-    <div class="col"><div class="card p-3"><h5 class="card-title">UI/UX Design Course</h5></div></div>
+    <div class="col"><div class="card p-3">
+      <h5 class="card-title">
+
+      <a th:href="@{/java}" class="text-decoration-none text-body">Java Full Stack Course</a>
+
+      </h5>
+    </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+      <a th:href="@{/python}" class="text-decoration-none text-body">Python Full Stack Course</a>
+         </h5>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+           <a th:href="@{/php}" class="text-decoration-none text-body">PHP Full Stack Course</a>
+        </h5>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+          <a th:href="@{/dotNet}" class="text-decoration-none text-body">.NET Full Stack Course</a>
+        </h5>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+          <a th:href="@{/mern}" class="text-decoration-none text-body">MERN Full Stack Course</a>
+        </h5>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+          <a th:href="@{/mean}" class="text-decoration-none text-body"> MEAN Full Stack Course</a>
+        </h5>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+          <a th:href="@{/flutter}" class="text-decoration-none text-body"> Android/iOS Mobile App Course in Google Flutter</a>
+        </h5>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+          <a th:href="@{/webDesigning}" class="text-decoration-none text-body">Website Designing Course</a>
+        </h5>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3">
+        <h5 class="card-title">
+          <a th:href="@{/uiDesigning}" class="text-decoration-none text-body">UI/UX Design Course</a>
+        </h5>
+      </div>
+    </div>
   </div>
 
   <!-- Networking, Server, Cloud & DevOps Courses -->
